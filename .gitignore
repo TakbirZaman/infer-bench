@@ -8,6 +8,7 @@ results/*.md
 results/raw/*.json
 !results/.gitkeep
 !results/raw/.gitkeep
+.playwright-mcp/
 notebooks/Untitled*
 notebooks/*_files/
 audit.json
