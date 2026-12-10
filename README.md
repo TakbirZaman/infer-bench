@@ -119,11 +119,33 @@ python -m src.cli compare; python -m src.cli report
   latency and is not used silently.
 - Tests need no GPU and no downloads: `python -m pytest tests -q`.
 
+## Verified on GPU — Tesla T4, Google Colab (2026-12-10)
+
+torch 2.14.1+cu130, CUDA 13.0, `Qwen/Qwen2.5-0.5B-Instruct`, 3 prompts × (1 warmup + 2 runs), 32 new tokens, greedy.
+
+| Experiment | tok/s (median) | TTFT ms | Peak VRAM GB | Token agreement | Status |
+|---|---:|---:|---:|---:|---|
+| baseline (FP32/eager) | 31.142 | 41.1 | 1.991 | 1.0 | VERIFIED / ACCEPTED |
+| SDPA (fp16) | 33.756 | 35.7 | 1.014 | 1.0 | VERIFIED / ACCEPTED |
+| SDPA + prompt-lookup speculative | 36.421 | 35.95 | 1.014 | 1.0 | VERIFIED / ACCEPTED |
+| FlashAttention-2 request | 33.353 | 36.6 | 1.014 | 1.0 | VERIFIED as **SDPA fallback** (flash-attn NOT INSTALLED; T4 cc 7.5 < 8.0 anyway) |
+| INT8 (bitsandbytes, weight-only) | 7.784 | 147.45 | 0.645 | 1.0 | VERIFIED / ACCEPTED (exact output, ~4× slower — dequant overhead) |
+| NF4 4-bit (bitsandbytes, weight-only) | 23.519 | 45.7 | 0.477 | 0.3125 | VERIFIED / **REJECTED** (below `min_token_agreement` 0.80 — quality gate working as designed) |
+| Ablation `best_combination` (SDPA + prompt-lookup) | 37.597 | 34.05 | 1.014 | 1.0 | VERIFIED / ACCEPTED |
+
+Caveats: in the first Colab ablation pass, rows other than the explicit baseline inherited
+`speculative=prompt_lookup` from `default.yaml` (a labelling bug, since fixed + regression-tested);
+those rows are SDPA+lookup runs. Measurements themselves were real generations. FT: token
+agreement is exact-position greedy agreement vs FP32 baseline — harsh for 4-bit; NF4's 0.31 does
+not mean the text is unreadable, it means drift is real and was rejected by policy.
+
 ## Limitations
 
 - Short-sequence attention gains are small; long-context effects are not claimed from short prompts.
-- A single host (this Windows CPU box / one Colab GPU) cannot verify cross-GPU behaviour;
-  GPU-only paths are `NOT VERIFIED` until run on that hardware.
+- Verified on one Colab Tesla T4 (cc 7.5) and one CPU Windows host. Cross-GPU behaviour
+  (Ampere+ FlashAttention-2, Hopper FA3, A100/L4/H100) remains `NOT VERIFIED` until run there.
+  Colab's free tier does not ship `bitsandbytes` — install it (`pip install bitsandbytes`)
+  before quantization experiments, as the notebook's quantization cell does.
 - Pre-existing unrelated files (`ARCHITECTURE.md`, `DATABASE_DESIGN.md`, `ERP_INTEGRATION.md`)
   were left untouched.
 
@@ -131,6 +153,6 @@ python -m src.cli compare; python -m src.cli report
 
 ```powershell
 git init; git add -A; git commit -m "Infer-Bench 1.0.0"
-# push to your fork, then open notebooks/infer_bench_colab.ipynb in Colab and set <OWNER>
+# push to your fork (remote: TakbirZaman/infer-bench); Colab notebook clones it directly
 python -m pytest tests -q
 ```
