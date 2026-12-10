@@ -1,0 +1,18 @@
+# Benchmark protocol (single-variable-at-a-time; see agent/inference-optimizer/SKILL.md)
+benchmark:
+  warmup: 1
+  runs: 2
+  prompts:
+    - "Explain in two sentences why the sky appears blue."
+    - "Write a Python function that returns the n-th Fibonacci number, with a docstring."
+    - "List five tips for debugging a slow SQL query."
+  max_new_tokens: 32
+  do_sample: false
+experiments:
+  - {label: baseline, dtype: auto, attention: eager, quantization: none}
+  - {label: sdpa, dtype: auto, attention: sdpa, quantization: none}
+  - {label: flash_attention_2, dtype: float16, attention: flash_attention_2, quantization: none}
+  - {label: int8, dtype: auto, attention: sdpa, quantization: int8}
+  - {label: nf4, dtype: float16, attention: sdpa, quantization: nf4}
+  - {label: speculative_prompt_lookup, dtype: auto, attention: sdpa, quantization: none, speculative_mode: prompt_lookup}
+  - {label: best_combination, dtype: auto, attention: sdpa, quantization: none}  # filled by ablation from measured best compatible pair

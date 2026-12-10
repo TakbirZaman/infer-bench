@@ -1,0 +1,31 @@
+# Infer-Bench consolidated default config (merged: default < models < benchmark when loaded via CLI)
+model:
+  id: Qwen/Qwen2.5-0.5B-Instruct
+  revision: null
+  dtype: auto          # auto | float32 | float16 | bfloat16
+  device: auto         # auto | cpu | cuda
+  attention: sdpa      # eager | sdpa | flash_attention_2
+  quantization: none   # none | int8 | nf4
+  draft_model: null
+  speculative:         # none | prompt_lookup | assistant
+    mode: prompt_lookup
+    prompt_lookup_num_tokens: 3
+    num_assistant_tokens: 5
+generation:
+  max_new_tokens: 32
+  temperature: 0.0
+  do_sample: false
+  seed: 42
+prompts:
+  - "Explain in two sentences why the sky appears blue."
+  - "Write a Python function that returns the n-th Fibonacci number, with a docstring."
+  - "List five tips for debugging a slow SQL query."
+benchmark:
+  warmup: 1
+  runs: 2
+quality:
+  min_token_agreement: 0.80   # below => REJECTED for recommendation
+  max_length_ratio_dev: 0.50
+recommendation:
+  weights: {speed: 0.5, memory: 0.3, quality: 0.2}
+results_dir: results

@@ -1,0 +1,14 @@
+# Model registry. Small free HF models first; draft must be same tokenizer family & smaller.
+models:
+  Qwen/Qwen2.5-0.5B-Instruct:
+    params_b: 0.5
+    notes: "Default target. Smallest Qwen2.5 tier; no smaller same-family draft exists, so speculative uses prompt-lookup by default."
+    suggested_quantization: [none, int8, nf4]
+  Qwen/Qwen2.5-1.5B-Instruct:
+    params_b: 1.5
+    notes: "Optional larger target; can pair with Qwen2.5-0.5B-Instruct as draft on GPU."
+    suggested_quantization: [none, int8, nf4]
+drafts:
+  Qwen/Qwen2.5-0.5B-Instruct:
+    for_target: Qwen/Qwen2.5-1.5B-Instruct
+    notes: "Same vocab as Qwen2.5 family; verify vocab equality at runtime (speculative.py)."

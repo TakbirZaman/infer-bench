@@ -1,0 +1,8 @@
+# Core (CPU-runnable). GPU extras (bitsandbytes, flash-attn) are optional & platform-specific:
+# install them only on a CUDA host; see README "GPU extras". Do NOT pip-install flash-attn on CPU Windows.
+torch>=2.2
+transformers>=4.44
+accelerate>=0.30
+PyYAML>=6.0
+psutil>=5.9
+pytest>=8.0
