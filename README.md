@@ -133,9 +133,21 @@ torch 2.14.1+cu130, CUDA 13.0, `Qwen/Qwen2.5-0.5B-Instruct`, 3 prompts × (1 war
 | NF4 4-bit (bitsandbytes, weight-only) | 23.519 | 45.7 | 0.477 | 0.3125 | VERIFIED / **REJECTED** (below `min_token_agreement` 0.80 — quality gate working as designed) |
 | Ablation `best_combination` (SDPA + prompt-lookup) | 37.597 | 34.05 | 1.014 | 1.0 | VERIFIED / ACCEPTED |
 
+Clean ablation re-run (fixed labelling, same T4): baseline 29.29 → SDPA 33.05 → SDPA-fallback
+(FA2 request) 36.59 → INT8 8.13 ACCEPTED → NF4 23.67 REJECTED (agreement 0.3125, reproduced) →
+prompt-lookup 35.64 → derived best_combination 36.93 tok/s, all agreement 1.0 except NF4.
+
+Assistant-model speculative decoding (genuine `assistant_model`, 1.5B target + 0.5B draft, T4):
+baseline 1.5B = 27.79 tok/s @ 3.10 GB; assisted = 22.29 tok/s @ 4.15 GB, token agreement **1.0**
+(exact greedy equivalence), acceptance rate *not exposed* by transformers 4.57. Verdict: mechanism
+VERIFIED, but slower on this short-prompt workload (draft overhead dominates at 32 tokens) — not
+recommended at this scale. (The 1.5B baseline record's REJECTED flag is a cross-model comparison
+artifact vs the previous 0.5B reference; its metrics are valid and it correctly served as the
+reference for the assisted run.)
+
 Caveats: in the first Colab ablation pass, rows other than the explicit baseline inherited
 `speculative=prompt_lookup` from `default.yaml` (a labelling bug, since fixed + regression-tested);
-those rows are SDPA+lookup runs. Measurements themselves were real generations. FT: token
+those rows are SDPA+lookup runs. Measurements themselves were real generations. Token
 agreement is exact-position greedy agreement vs FP32 baseline — harsh for 4-bit; NF4's 0.31 does
 not mean the text is unreadable, it means drift is real and was rejected by policy.
 
