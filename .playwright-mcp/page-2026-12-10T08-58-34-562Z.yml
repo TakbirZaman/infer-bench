@@ -1,0 +1,225 @@
+- generic [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - link "Skip to main content" [ref=f11e5] [cursor=pointer]:
+      - /url: "#notebook-main"
+    - banner [ref=f11e9]:
+      - generic [ref=f11e10]:
+        - generic [ref=f11e12]:
+          - generic [ref=f11e13]: Colab is now part of Google AI Plans.
+          - text: Get upgraded compute power and a suite of new AI tools all in one bundle.
+        - generic [ref=f11e14]:
+          - link "Explore the Plans Link will open in a new tab" [ref=f11e17] [cursor=pointer]:
+            - /url: /signup
+            - generic [ref=f11e19]: Explore the Plans
+          - generic "Close" [ref=f11e20]:
+            - button "Close" [ref=f11e21] [cursor=pointer]
+      - generic [ref=f11e27]:
+        - link "Colab home" [ref=f11e30] [cursor=pointer]:
+          - /url: https://colab.research.google.com/
+        - generic [ref=f11e39]:
+          - generic [ref=f11e40]:
+            - img "Notebook stored in GitHub" [ref=f11e41]
+            - textbox "Notebook name" [disabled] [ref=f11e44]: infer_bench_colab.ipynb
+            - generic [aria-hidden] [ref=f11e45]: infer_bench_colab.ipynb_
+          - menubar [ref=f11e48]:
+            - button "File" [ref=f11e49] [cursor=pointer]
+            - button "Edit" [ref=f11e53] [cursor=pointer]
+            - button "View" [ref=f11e57] [cursor=pointer]
+            - button "Insert" [ref=f11e61] [cursor=pointer]
+            - button "Runtime" [ref=f11e65] [cursor=pointer]
+            - button "Tools" [ref=f11e69] [cursor=pointer]
+            - button "Help" [ref=f11e73] [cursor=pointer]
+        - generic [ref=f11e77]:
+          - button "Open settings" [ref=f11e79] [cursor=pointer]
+          - button "Share notebook" [ref=f11e86] [cursor=pointer]:
+            - generic [ref=f11e89]: Share
+          - 'button "Google Account: Takbir Zaman Bhuiyan (takbirzamanbhuiyan@gmail.com)" [ref=f11e97] [cursor=pointer]'
+    - generic [ref=f11e100]:
+      - button "Commands Show command palette Ctrl+Shift+P" [ref=f11e104] [cursor=pointer]:
+        - generic [ref=f11e107]:
+          - generic:
+            - generic [ref=f11e108]: Commands
+            - generic [ref=f11e109]: Show command palette Ctrl+Shift+P
+      - generic [ref=f11e110]:
+        - button "Code Insert code cell below Ctrl+M B" [ref=f11e114] [cursor=pointer]:
+          - generic [ref=f11e117]:
+            - generic:
+              - generic [ref=f11e118]: Code
+              - generic [ref=f11e119]: Insert code cell below Ctrl+M B
+        - button "Insert code cell options" [ref=f11e121] [cursor=pointer]
+      - button "Text Add text cell" [ref=f11e127] [cursor=pointer]:
+        - generic [ref=f11e130]:
+          - generic:
+            - generic [ref=f11e131]: Text
+            - generic [ref=f11e132]: Add text cell
+      - generic [ref=f11e134]:
+        - button "Run all Run all cells in notebook" [ref=f11e138] [cursor=pointer]:
+          - generic [ref=f11e141]:
+            - generic:
+              - generic [ref=f11e142]: Run all
+              - generic [ref=f11e143]: Run all cells in notebook
+        - button "More actions" [ref=f11e145] [cursor=pointer]
+      - button "Copy to Drive" [ref=f11e152] [cursor=pointer]
+      - generic [ref=f11e157]:
+        - button "Connect Connect to a new runtime" [ref=f11e161] [cursor=pointer]:
+          - generic [ref=f11e163]:
+            - generic:
+              - generic [ref=f11e164]: Connect
+              - generic [ref=f11e165]: Connect to a new runtime
+        - button "Additional connection options" [ref=f11e167] [cursor=pointer]
+      - button "Toggle header visibility" [ref=f11e171] [cursor=pointer]
+    - generic [ref=f11e174]:
+      - complementary "left pane" [ref=f11e175]:
+        - toolbar [ref=f11e176]:
+          - generic [ref=f11e177]:
+            - generic "Table of contents" [ref=f11e179]:
+              - button "Table of contents" [ref=f11e180] [cursor=pointer]
+            - generic "Find and replace" [ref=f11e185]:
+              - button "Find and replace" [ref=f11e186] [cursor=pointer]
+            - generic "Code snippets" [ref=f11e191]:
+              - button "Code snippets" [ref=f11e192] [cursor=pointer]
+            - generic "Data inspector" [ref=f11e197]:
+              - button "Data inspector" [ref=f11e198] [cursor=pointer]
+            - generic "Secrets" [ref=f11e203]:
+              - button "Secrets" [ref=f11e204] [cursor=pointer]
+            - generic "Files" [ref=f11e209]:
+              - button "Files" [ref=f11e210] [cursor=pointer]
+            - generic "Data explorer" [ref=f11e215]:
+              - button "Data explorer" [ref=f11e216] [cursor=pointer]
+      - main "Notebook" [ref=f11e229]:
+        - generic [ref=f11e230]:
+          - generic [ref=f11e235]:
+            - 'region "Cell 0: Text cell: Infer-Bench on Google Colab" [active] [ref=f11e236]':
+              - generic [ref=f11e237]:
+                - generic:
+                  - button "Move cell up Ctrl+M K" [disabled]
+                - button "Move cell down Ctrl+M J" [ref=f11e239] [cursor=pointer]
+                - button "Edit" [ref=f11e243] [cursor=pointer]
+                - button "Delete cell Ctrl+M D" [ref=f11e247] [cursor=pointer]
+                - button "More cell actions" [ref=f11e251] [cursor=pointer]
+              - generic [ref=f11e259]:
+                - generic [ref=f11e260]:
+                  - generic "Collapse 7 child cells under Infer-Bench on Google Colab (Press <Shift> to also collapse sibling sections)" [ref=f11e261]:
+                    - button "Collapse 7 child cells under Infer-Bench on Google Colab (Press <Shift> to also collapse sibling sections)" [ref=f11e262] [cursor=pointer]
+                  - heading "Infer-Bench on Google Colab" [level=1] [ref=f11e266]
+                - paragraph [ref=f11e267]: Reproducible LLM inference optimization laboratory. The GPU is audited first -- whatever Colab assigns (T4/P100/A100/L4) is detected, never assumed. CPU fallback verifies the pipeline only.
+                - paragraph [ref=f11e268]:
+                  - text: "Methodology:"
+                  - code [ref=f11e269]: agent/inference-optimizer/SKILL.md
+                  - text: . One variable at a time; unsupported features are recorded UNSUPPORTED, never faked.
+            - 'region "Cell 1: Code cell:" [ref=f11e271]':
+              - generic [ref=f11e274]:
+                - generic [ref=f11e275]:
+                  - generic [ref=f11e279]:
+                    - button "Run cell" [ref=f11e280] [cursor=pointer]
+                    - generic [ref=f11e284]: "[ ]"
+                  - code [ref=f11e288]:
+                    - generic [ref=f11e289]:
+                      - generic [aria-hidden] [ref=f11e318]:
+                        - generic [ref=f11e319]: "# 1. Clone the project and install deps (idempotent)"
+                        - generic [ref=f11e321]: import subprocess, sys, os
+                        - generic [ref=f11e323]: "def sh(cmd):"
+                        - generic [ref=f11e325]: r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+                        - generic [ref=f11e327]: print(r.stdout[-1500:]); print(r.stderr[-500:])
+                        - generic [ref=f11e329]: "if not os.path.exists('infer-bench'):"
+                        - generic [ref=f11e331]: sh('git clone https://github.com/TakbirZaman/infer-bench.git infer-bench')
+                        - generic [ref=f11e333]: os.chdir('infer-bench')
+                        - generic [ref=f11e335]: "sh(f\"{sys.executable} -m pip install -q -r requirements.txt\")"
+                        - generic [ref=f11e337]: "sh(f\"{sys.executable} -c \\\"import torch; print('torch', torch.__version__, 'cuda:', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')\\\"\")"
+                      - textbox "Editor content" [ref=f11e343]
+                - region "Cell 1 output"
+            - 'region "Cell 2: Code cell:" [ref=f11e345]':
+              - generic [ref=f11e348]:
+                - generic [ref=f11e349]:
+                  - generic [ref=f11e353]:
+                    - button "Run cell" [ref=f11e354] [cursor=pointer]
+                    - generic [ref=f11e358]: "[ ]"
+                  - generic [ref=f11e362]:
+                    - generic [ref=f11e363]: "# 2. Hardware audit FIRST (mandatory before loading any model)"
+                    - generic [ref=f11e364]: "!python -m src.cli audit"
+                - region "Cell 2 output"
+            - 'region "Cell 3: Code cell:" [ref=f11e366]':
+              - generic [ref=f11e369]:
+                - generic [ref=f11e370]:
+                  - generic [ref=f11e374]:
+                    - button "Run cell" [ref=f11e375] [cursor=pointer]
+                    - generic [ref=f11e379]: "[ ]"
+                  - generic [ref=f11e383]:
+                    - generic [ref=f11e384]: "# 3. Baseline (FP32/eager on CPU, auto dtype on GPU) -- frozen quality reference"
+                    - generic [ref=f11e385]: "!python -m src.cli baseline"
+                - region "Cell 3 output"
+            - 'region "Cell 4: Code cell:" [ref=f11e387]':
+              - generic [ref=f11e390]:
+                - generic [ref=f11e391]:
+                  - generic [ref=f11e395]:
+                    - button "Run cell" [ref=f11e396] [cursor=pointer]
+                    - generic [ref=f11e400]: "[ ]"
+                  - generic [ref=f11e404]:
+                    - generic [ref=f11e405]: "# 4. One experiment at a time (unsupported ones are recorded, not faked)"
+                    - generic [ref=f11e406]: "!python -m src.cli benchmark --label sdpa --attention sdpa --dtype auto"
+                    - generic [ref=f11e407]: "# Genuine assisted generation via prompt-lookup (no draft model needed):"
+                    - generic [ref=f11e408]: "!python -m src.cli benchmark --label spec_lookup --attention sdpa --speculative prompt_lookup"
+                    - generic [ref=f11e409]: "# Quantization on GPU hosts (bitsandbytes):"
+                    - generic [ref=f11e410]: "# !python -m src.cli benchmark --label nf4 --quantization nf4 --dtype float16 --attention sdpa"
+                    - generic [ref=f11e411]: "# !python -m src.cli benchmark --label int8 --quantization int8 --dtype float16 --attention sdpa"
+                - region "Cell 4 output"
+            - 'region "Cell 5: Code cell:" [ref=f11e413]':
+              - generic [ref=f11e416]:
+                - generic [ref=f11e417]:
+                  - generic [ref=f11e421]:
+                    - button "Run cell" [ref=f11e422] [cursor=pointer]
+                    - generic [ref=f11e426]: "[ ]"
+                  - generic [ref=f11e430]:
+                    - generic [ref=f11e431]: "# 5. Full ablation: baseline -> sdpa -> flash_attention_2 -> int8 -> nf4 -> speculative -> best_combination (derived)"
+                    - generic [ref=f11e432]: "!python -m src.cli ablation"
+                - region "Cell 5 output"
+            - 'region "Cell 6: Code cell:" [ref=f11e434]':
+              - generic [ref=f11e437]:
+                - generic [ref=f11e438]:
+                  - generic [ref=f11e442]:
+                    - button "Run cell" [ref=f11e443] [cursor=pointer]
+                    - generic [ref=f11e447]: "[ ]"
+                  - generic [ref=f11e451]:
+                    - generic [ref=f11e452]: "# 6. Compare + report, export results zip"
+                    - generic [ref=f11e453]: "!python -m src.cli compare"
+                    - generic [ref=f11e454]: "!python -m src.cli report"
+                    - generic [ref=f11e455]: import shutil
+                    - generic [ref=f11e456]: shutil.make_archive('infer-bench-results', 'zip', 'results')
+                    - generic [ref=f11e457]: print('infer-bench-results.zip ready')
+                    - generic [ref=f11e458]: "try:"
+                    - generic [ref=f11e459]: from google.colab import files; files.download('infer-bench-results.zip')
+                    - generic [ref=f11e460]: "except Exception as e:"
+                    - generic [ref=f11e461]: print('download skipped:', e)
+                - region "Cell 6 output"
+            - 'region "Cell 7: Text cell: Notes" [ref=f11e463]':
+              - generic [ref=f11e469]:
+                - heading "Notes" [level=2] [ref=f11e471]
+                - list [ref=f11e472]:
+                  - listitem [ref=f11e473]:
+                    - text: Results are append-only (
+                    - code [ref=f11e474]: results/experiments.json|csv
+                    - text: ","
+                    - code [ref=f11e475]: results/raw/<id>.json
+                    - text: ) -- disconnects lose nothing saved.
+                  - listitem [ref=f11e476]:
+                    - text: Default model
+                    - code [ref=f11e477]: Qwen/Qwen2.5-0.5B-Instruct
+                    - text: (~1 GB fp16). Do not download every model at once.
+                  - listitem [ref=f11e478]: CPU timings verify the pipeline; they are not GPU performance claims.
+          - generic [ref=f11e481]:
+            - link "Colab paid products Link will open in a new tab" [ref=f11e482] [cursor=pointer]:
+              - /url: /signup?utm_source=footer&utm_medium=link&utm_campaign=footer_links
+              - text: Colab paid products
+            - text: "-"
+            - link "Cancel contracts here Link will open in a new tab" [ref=f11e483] [cursor=pointer]:
+              - /url: /cancel-subscription
+              - text: Cancel contracts here
+    - button "Toggle Gemini" [ref=f11e485] [cursor=pointer]
+    - region "Runtime status bar" [ref=f11e489]:
+      - generic [ref=f11e490]:
+        - generic:
+          - button "Variables" [ref=f11e493] [cursor=pointer]
+          - button "Terminal" [ref=f11e499] [cursor=pointer]
+  - generic [ref=f11e503]:
+    - alert
+    - alert

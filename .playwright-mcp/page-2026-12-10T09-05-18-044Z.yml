@@ -1,0 +1,340 @@
+- generic [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - link "Skip to main content" [ref=f11e5] [cursor=pointer]:
+      - /url: "#notebook-main"
+    - banner [ref=f11e9]:
+      - generic [ref=f11e10]:
+        - generic [ref=f11e12]:
+          - generic [ref=f11e13]: Colab is now part of Google AI Plans.
+          - text: Get upgraded compute power and a suite of new AI tools all in one bundle.
+        - generic [ref=f11e14]:
+          - link "Explore the Plans Link will open in a new tab" [ref=f11e17] [cursor=pointer]:
+            - /url: /signup
+            - generic [ref=f11e19]: Explore the Plans
+          - generic "Close" [ref=f11e20]:
+            - button "Close" [ref=f11e21] [cursor=pointer]
+      - generic [ref=f11e27]:
+        - link "Colab home" [ref=f11e30] [cursor=pointer]:
+          - /url: https://colab.research.google.com/
+        - generic [ref=f11e39]:
+          - generic [ref=f11e40]:
+            - img "Notebook stored in GitHub" [ref=f11e41]
+            - textbox "Notebook name" [disabled] [ref=f11e44]: infer_bench_colab.ipynb
+            - generic [aria-hidden] [ref=f11e45]: infer_bench_colab.ipynb_
+            - button "Save in GitHub to keep changes" [ref=f11e737] [cursor=pointer]
+          - menubar [active] [ref=f11e48]:
+            - button "File" [ref=f11e49] [cursor=pointer]
+            - button "Edit" [ref=f11e53] [cursor=pointer]
+            - button "View" [ref=f11e57] [cursor=pointer]
+            - button "Insert" [ref=f11e61] [cursor=pointer]
+            - button "Runtime" [ref=f11e65] [cursor=pointer]
+            - button "Tools" [ref=f11e69] [cursor=pointer]
+            - button "Help" [ref=f11e73] [cursor=pointer]
+        - generic [ref=f11e77]:
+          - button "Open settings" [ref=f11e79] [cursor=pointer]
+          - button "Share notebook" [ref=f11e86] [cursor=pointer]:
+            - generic [ref=f11e89]: Share
+          - 'button "Google Account: Takbir Zaman Bhuiyan (takbirzamanbhuiyan@gmail.com)" [ref=f11e97] [cursor=pointer]'
+    - generic [ref=f11e100]:
+      - button "Commands Show command palette Ctrl+Shift+P" [ref=f11e104] [cursor=pointer]:
+        - generic [ref=f11e107]:
+          - generic:
+            - generic [ref=f11e108]: Commands
+            - generic [ref=f11e109]: Show command palette Ctrl+Shift+P
+      - generic [ref=f11e110]:
+        - button "Code Insert code cell below Ctrl+M B" [ref=f11e114] [cursor=pointer]:
+          - generic [ref=f11e117]:
+            - generic:
+              - generic [ref=f11e118]: Code
+              - generic [ref=f11e119]: Insert code cell below Ctrl+M B
+        - button "Insert code cell options" [ref=f11e121] [cursor=pointer]
+      - button "Text Add text cell" [ref=f11e127] [cursor=pointer]:
+        - generic [ref=f11e130]:
+          - generic:
+            - generic [ref=f11e131]: Text
+            - generic [ref=f11e132]: Add text cell
+      - generic [ref=f11e134]:
+        - button "Run all Run all cells in notebook" [ref=f11e138] [cursor=pointer]:
+          - generic [ref=f11e141]:
+            - generic:
+              - generic [ref=f11e142]: Run all
+              - generic [ref=f11e143]: Run all cells in notebook
+        - button "More actions" [ref=f11e145] [cursor=pointer]
+      - button "Copy to Drive" [ref=f11e152] [cursor=pointer]
+      - generic [ref=f11e157]:
+        - button "Focus the last run cell" [ref=f11e508] [cursor=pointer]
+        - 'button "RAM Disk Waiting to finish the current execution. Python 3 Google Compute Engine backend (GPU) RAM: 1.97 GB/12.67 GB Disk: 0.12 GB/112.64 GB" [ref=f11e817] [cursor=pointer]':
+          - generic [ref=f11e163]:
+            - generic:
+              - generic [ref=f11e743]:
+                - generic [ref=f11e744]: RAM
+                - generic [ref=f11e747]: Disk
+              - generic [ref=f11e165]: "Waiting to finish the current execution. Python 3 Google Compute Engine backend (GPU) RAM: 1.97 GB/12.67 GB Disk: 0.12 GB/112.64 GB"
+        - button "Additional connection options" [ref=f11e167] [cursor=pointer]
+      - button "Toggle header visibility" [ref=f11e171] [cursor=pointer]
+    - generic [ref=f11e174]:
+      - complementary "left pane" [ref=f11e175]:
+        - toolbar [ref=f11e176]:
+          - generic [ref=f11e177]:
+            - generic "Table of contents" [ref=f11e179]:
+              - button "Table of contents" [ref=f11e180] [cursor=pointer]
+            - generic "Find and replace" [ref=f11e185]:
+              - button "Find and replace" [ref=f11e186] [cursor=pointer]
+            - generic "Code snippets" [ref=f11e191]:
+              - button "Code snippets" [ref=f11e192] [cursor=pointer]
+            - generic "Data inspector" [ref=f11e197]:
+              - button "Data inspector" [ref=f11e198] [cursor=pointer]
+            - generic "Secrets" [ref=f11e203]:
+              - button "Secrets" [ref=f11e204] [cursor=pointer]
+            - generic "Files" [ref=f11e209]:
+              - button "Files" [ref=f11e210] [cursor=pointer]
+            - generic "Data explorer" [ref=f11e215]:
+              - button "Data explorer" [ref=f11e216] [cursor=pointer]
+      - main "Notebook" [ref=f11e229]:
+        - generic [ref=f11e230]:
+          - generic [ref=f11e235]:
+            - 'region "Cell 0: Text cell: Infer-Bench on Google Colab" [ref=f11e236]':
+              - generic [ref=f11e237]:
+                - generic:
+                  - button "Move cell up Ctrl+M K" [disabled]
+                - button "Move cell down Ctrl+M J" [ref=f11e239] [cursor=pointer]
+                - button "Edit" [ref=f11e243] [cursor=pointer]
+                - button "Delete cell Ctrl+M D" [ref=f11e247] [cursor=pointer]
+                - button "More cell actions" [ref=f11e251] [cursor=pointer]
+              - generic [ref=f11e259]:
+                - generic [ref=f11e260]:
+                  - generic "Collapse 7 child cells under Infer-Bench on Google Colab (Press <Shift> to also collapse sibling sections)" [ref=f11e261]:
+                    - button "Collapse 7 child cells under Infer-Bench on Google Colab (Press <Shift> to also collapse sibling sections)" [ref=f11e262] [cursor=pointer]
+                  - heading "Infer-Bench on Google Colab" [level=1] [ref=f11e266]
+                - paragraph [ref=f11e267]: Reproducible LLM inference optimization laboratory. The GPU is audited first -- whatever Colab assigns (T4/P100/A100/L4) is detected, never assumed. CPU fallback verifies the pipeline only.
+                - paragraph [ref=f11e268]:
+                  - text: "Methodology:"
+                  - code [ref=f11e269]: agent/inference-optimizer/SKILL.md
+                  - text: . One variable at a time; unsupported features are recorded UNSUPPORTED, never faked.
+            - 'region "Cell 1: Code cell:" [ref=f11e271]':
+              - generic [ref=f11e274]:
+                - generic [ref=f11e275]:
+                  - generic [ref=f11e279]:
+                    - button "Run cell" [ref=f11e280] [cursor=pointer]
+                    - generic [ref=f11e284]:
+                      - generic [ref=f11e285]: "[1]"
+                      - generic [ref=f11e820]: 8s
+                  - code [ref=f11e288]:
+                    - generic [ref=f11e289]:
+                      - generic [aria-hidden] [ref=f11e318]:
+                        - generic [ref=f11e319]: "# 1. Clone the project and install deps (idempotent)"
+                        - generic [ref=f11e321]: import subprocess, sys, os
+                        - generic [ref=f11e323]: "def sh(cmd):"
+                        - generic [ref=f11e325]: r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+                        - generic [ref=f11e327]: print(r.stdout[-1500:]); print(r.stderr[-500:])
+                        - generic [ref=f11e329]: "if not os.path.exists('infer-bench'):"
+                        - generic [ref=f11e331]: sh('git clone https://github.com/TakbirZaman/infer-bench.git infer-bench')
+                        - generic [ref=f11e333]: os.chdir('infer-bench')
+                        - generic [ref=f11e335]: "sh(f\"{sys.executable} -m pip install -q -r requirements.txt\")"
+                        - generic [ref=f11e337]: "sh(f\"{sys.executable} -c \\\"import torch; print('torch', torch.__version__, 'cuda:', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')\\\"\")"
+                      - textbox "Editor content" [ref=f11e343]
+                - region "Cell 1 output" [ref=f11e823]:
+                  - generic [ref=f11e824]:
+                    - generic [ref=f11e826]:
+                      - button "Show/hide output" [ref=f11e828] [cursor=pointer]
+                      - button "Code cell output actions" [ref=f11e832] [cursor=pointer]
+                    - group [ref=f11e839]:
+                      - generic [ref=f11e840]: "Cloning into 'infer-bench'... torch 2.14.1+cu130 cuda: True Tesla T4"
+            - 'region "Cell 2: Code cell:" [ref=f11e345]':
+              - generic [ref=f11e348]:
+                - generic [ref=f11e349]:
+                  - generic [ref=f11e353]:
+                    - button "Run cell" [ref=f11e354] [cursor=pointer]
+                    - generic [ref=f11e358]:
+                      - generic [ref=f11e359]: "[2]"
+                      - generic [ref=f11e844]: 4s
+                  - generic [ref=f11e362]:
+                    - generic [ref=f11e363]: "# 2. Hardware audit FIRST (mandatory before loading any model)"
+                    - generic [ref=f11e364]: "!python -m src.cli audit"
+                - region "Cell 2 output" [ref=f11e847]:
+                  - generic [ref=f11e848]:
+                    - generic [ref=f11e850]:
+                      - button "Show/hide output" [ref=f11e852] [cursor=pointer]
+                      - button "Code cell output actions" [ref=f11e856] [cursor=pointer]
+                    - group [ref=f11e863]:
+                      - generic [ref=f11e864]: "/content/infer-bench/src/hardware.py:46: UserWarning: Memory efficient kernel not used because: (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:1240.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:600.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Flash attention kernel not used because: (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:1242.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:457.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:1244.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:922.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:588.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:863.) F.scaled_dot_product_attention(q, q, q, is_causal=True) { \"os\": \"Linux-6.6.159+-x86_64-with-glibc2.39\", \"python\": \"3.13.18\", \"cpu_count\": \"x86_64\", \"packages\": { \"torch\": \"2.14.1+cu130\", \"transformers\": \"5.24.1\", \"accelerate\": \"1.16.0\", \"bitsandbytes\": null, \"flash-attn\": null, \"peft\": \"0.22.0\", \"psutil\": \"5.9.5\" }, \"disk_free_gb\": 120.84, \"capabilities\": { \"cuda\": \"SUPPORTED\", \"sdpa\": \"SUPPORTED\", \"fp16_gpu\": \"SUPPORTED\", \"bf16_gpu\": \"SUPPORTED\", \"flash_attention_2\": \"NOT INSTALLED\", \"flash_attention_3\": \"NOT INSTALLED\", \"int8_bitsandbytes\": \"NOT INSTALLED\", \"nf4_bitsandbytes\": \"NOT INSTALLED\", \"speculative_decoding\": \"SUPPORTED\" }, \"ram\": { \"total_gb\": 13.61, \"available_gb\": 12.31 }, \"torch\": \"2.14.1+cu130\", \"cuda_runtime\": \"13.0\", \"cuda_available\": true, \"gpu\": { \"count\": 1, \"name\": \"Tesla T4\", \"compute_capability\": \"7.5\", \"total_memory_gb\": 15.64, \"free_memory_gb\": 15.53 }, \"sdpa_backend_probes\": { \"FLASH_ATTENTION\": \"UNSUPPORTED (RuntimeError)\", \"EFFICIENT_ATTENTION\": \"SUPPORTED\", \"CUDNN_ATTENTION\": \"UNSUPPORTED (RuntimeError)\", \"MATH\": \"SUPPORTED\" }, \"speculative_note\": \"Transformers assisted generation (assistant_model / prompt_lookup_num_tokens) available; tokenizer/vocab compatibility must be checked per model pair.\" }"
+            - 'region "Cell 3: Code cell:" [ref=f11e366]':
+              - generic [ref=f11e369]:
+                - generic [ref=f11e370]:
+                  - generic [ref=f11e374]:
+                    - button "Run cell" [ref=f11e375] [cursor=pointer]:
+                      - progressbar [ref=f11e867]
+                    - generic [ref=f11e379]: "[3]"
+                  - generic [ref=f11e383]:
+                    - generic [ref=f11e384]: "# 3. Baseline (FP32/eager on CPU, auto dtype on GPU) -- frozen quality reference"
+                    - generic [ref=f11e385]: "!python -m src.cli baseline"
+                - region "Cell 3 output" [ref=f11e875]:
+                  - generic [ref=f11e876]:
+                    - generic [ref=f11e878]:
+                      - button "Show/hide output" [ref=f11e880] [cursor=pointer]
+                      - button "Code cell output actions" [ref=f11e884] [cursor=pointer]
+                    - group [ref=f11e891]:
+                      - generic [ref=f11e893]:
+                        - generic [ref=f11e894]:
+                          - text: "/content/infer-bench/src/hardware.py:46: UserWarning: Memory efficient kernel not used because: (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:1240.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:600.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Flash attention kernel not used because: (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:1242.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:457.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:1244.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:922.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:588.) F.scaled_dot_product_attention(q, q, q, is_causal=True) /content/infer-bench/src/hardware.py:46: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:863.) F.scaled_dot_product_attention(q, q, q, is_causal=True) 2026-12-10 09:05:05,985 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/agent-harnesses" [ref=f11e895] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/agent-harnesses
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,027 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct" [ref=f11e896] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,067 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/config.json" [ref=f11e897] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/config.json
+                          - text: "\"HTTP/1.1 307 Temporary Redirect\" Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads. 2026-12-10 09:05:06,067 WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads. 2026-12-10 09:05:06,082 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fconfig.json=&etag=%220dbb161213629a23f0fc00ef286e6b1e366d180f%22" [ref=f11e898] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fconfig.json=&etag=%220dbb161213629a23f0fc00ef286e6b1e366d180f%22
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,098 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fconfig.json=&etag=%220dbb161213629a23f0fc00ef286e6b1e366d180f%22" [ref=f11e899] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fconfig.json=&etag=%220dbb161213629a23f0fc00ef286e6b1e366d180f%22
+                          - text: "\"HTTP/1.1 200 OK\" config.json: 100% 659/659 [00:00<00:00, 3.07MB/s] 2026-12-10 09:05:06,145 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json" [ref=f11e900] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json
+                          - text: "\"HTTP/1.1 307 Temporary Redirect\" 2026-12-10 09:05:06,160 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer_config.json=&etag=%2207bfe0640cb5a0037f9322287fbfc682806cf672%22" [ref=f11e901] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer_config.json=&etag=%2207bfe0640cb5a0037f9322287fbfc682806cf672%22
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,176 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer_config.json=&etag=%2207bfe0640cb5a0037f9322287fbfc682806cf672%22" [ref=f11e902] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer_config.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer_config.json=&etag=%2207bfe0640cb5a0037f9322287fbfc682806cf672%22
+                          - text: "\"HTTP/1.1 200 OK\" tokenizer_config.json: 100% 7.30k/7.30k [00:00<00:00, 24.8MB/s] 2026-12-10 09:05:06,272 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false" [ref=f11e903] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false
+                          - text: "\"HTTP/1.1 404 Not Found\" 2026-12-10 09:05:06,314 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false" [ref=f11e904] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main?recursive=true&expand=false
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,351 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json" [ref=f11e905] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json
+                          - text: "\"HTTP/1.1 307 Temporary Redirect\" 2026-12-10 09:05:06,365 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22" [ref=f11e906] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,381 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22" [ref=f11e907] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/vocab.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22
+                          - text: "\"HTTP/1.1 200 OK\" vocab.json: 100% 2.78M/2.78M [00:00<00:00, 50.3MB/s] 2026-12-10 09:05:06,479 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt" [ref=f11e908] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt
+                          - text: "\"HTTP/1.1 307 Temporary Redirect\" 2026-12-10 09:05:06,494 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22" [ref=f11e909] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,510 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22" [ref=f11e910] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/merges.txt?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22
+                          - text: "\"HTTP/1.1 200 OK\" merges.txt: 100% 1.67M/1.67M [00:00<00:00, 121MB/s] 2026-12-10 09:05:06,559 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json" [ref=f11e911] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json
+                          - text: "\"HTTP/1.1 307 Temporary Redirect\" 2026-12-10 09:05:06,574 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer.json=&etag=%22443909a61d429dff23010e5bddd28ff530edda00%22" [ref=f11e912] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer.json=&etag=%22443909a61d429dff23010e5bddd28ff530edda00%22
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:06,590 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer.json=&etag=%22443909a61d429dff23010e5bddd28ff530edda00%22" [ref=f11e913] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/resolve-cache/models/Qwen/Qwen2.5-0.5B-Instruct/7ae557604adf67be50417f59c2c2f167def9a775/tokenizer.json?%2FQwen%2FQwen2.5-0.5B-Instruct%2Fresolve%2F7ae557604adf67be50417f59c2c2f167def9a775%2Ftokenizer.json=&etag=%22443909a61d429dff23010e5bddd28ff530edda00%22
+                          - text: "\"HTTP/1.1 200 OK\" tokenizer.json: 100% 7.03M/7.03M [00:00<00:00, 134MB/s] 2026-12-10 09:05:06,681 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/added_tokens.json" [ref=f11e914] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/added_tokens.json
+                          - text: "\"HTTP/1.1 404 Not Found\" 2026-12-10 09:05:06,718 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/special_tokens_map.json" [ref=f11e915] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/special_tokens_map.json
+                          - text: "\"HTTP/1.1 404 Not Found\" 2026-12-10 09:05:06,758 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/chat_template.jinja" [ref=f11e916] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/chat_template.jinja
+                          - text: "\"HTTP/1.1 404 Not Found\" 2026-12-10 09:05:07,182 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct" [ref=f11e917] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:07,222 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct" [ref=f11e918] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct
+                          - text: "\"HTTP/1.1 200 OK\" 2026-12-10 09:05:07,263 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/adapter_config.json" [ref=f11e919] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/adapter_config.json
+                          - text: "\"HTTP/1.1 404 Not Found\" 2026-12-10 09:05:16,690 INFO httpx: HTTP Request: HEAD"
+                          - link "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/model.safetensors" [ref=f11e920] [cursor=pointer]:
+                            - /url: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/7ae557604adf67be50417f59c2c2f167def9a775/model.safetensors
+                          - text: "\"HTTP/1.1 302 Found\" 2026-12-10 09:05:16,793 INFO httpx: HTTP Request: GET"
+                          - link "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/xet-read-token/7ae557604adf67be50417f59c2c2f167def9a775" [ref=f11e921] [cursor=pointer]:
+                            - /url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/xet-read-token/7ae557604adf67be50417f59c2c2f167def9a775
+                          - text: "\"HTTP/1.1 200 OK\" model.safetensors: downloading bytes: 1% 7.55M/988M [00:00<00:42, 22.9MB/s] model.safetensors: downloading bytes: 22% 215M/988M [00:00<00:02, 317MB/s, 17.3MB/s ] model.safetensors: downloading bytes: 30% 296M/988M [00:01<00:02, 234MB/s, 26.1MB/s ]"
+                        - textbox [ref=f11e923]
+            - 'region "Cell 4: Code cell:" [ref=f11e387]':
+              - generic [ref=f11e390]:
+                - generic [ref=f11e391]:
+                  - generic [ref=f11e395]:
+                    - button "Run cell" [ref=f11e396] [cursor=pointer]
+                    - generic [ref=f11e400]: "[ ]"
+                  - generic [ref=f11e404]:
+                    - generic [ref=f11e405]: "# 4. One experiment at a time (unsupported ones are recorded, not faked)"
+                    - generic [ref=f11e406]: "!python -m src.cli benchmark --label sdpa --attention sdpa --dtype auto"
+                    - generic [ref=f11e407]: "# Genuine assisted generation via prompt-lookup (no draft model needed):"
+                    - generic [ref=f11e408]: "!python -m src.cli benchmark --label spec_lookup --attention sdpa --speculative prompt_lookup"
+                    - generic [ref=f11e409]: "# Quantization on GPU hosts (bitsandbytes):"
+                    - generic [ref=f11e410]: "# !python -m src.cli benchmark --label nf4 --quantization nf4 --dtype float16 --attention sdpa"
+                    - generic [ref=f11e411]: "# !python -m src.cli benchmark --label int8 --quantization int8 --dtype float16 --attention sdpa"
+                - region "Cell 4 output"
+            - 'region "Cell 5: Code cell:" [ref=f11e413]':
+              - generic [ref=f11e416]:
+                - generic [ref=f11e417]:
+                  - generic [ref=f11e421]:
+                    - button "Run cell" [ref=f11e422] [cursor=pointer]
+                    - generic [ref=f11e426]: "[ ]"
+                  - generic [ref=f11e430]:
+                    - generic [ref=f11e431]: "# 5. Full ablation: baseline -> sdpa -> flash_attention_2 -> int8 -> nf4 -> speculative -> best_combination (derived)"
+                    - generic [ref=f11e432]: "!python -m src.cli ablation"
+                - region "Cell 5 output"
+            - 'region "Cell 6: Code cell:" [ref=f11e434]':
+              - generic [ref=f11e437]:
+                - generic [ref=f11e438]:
+                  - generic [ref=f11e442]:
+                    - button "Run cell" [ref=f11e443] [cursor=pointer]
+                    - generic [ref=f11e447]: "[ ]"
+                  - generic [ref=f11e451]:
+                    - generic [ref=f11e452]: "# 6. Compare + report, export results zip"
+                    - generic [ref=f11e453]: "!python -m src.cli compare"
+                    - generic [ref=f11e454]: "!python -m src.cli report"
+                    - generic [ref=f11e455]: import shutil
+                    - generic [ref=f11e456]: shutil.make_archive('infer-bench-results', 'zip', 'results')
+                    - generic [ref=f11e457]: print('infer-bench-results.zip ready')
+                    - generic [ref=f11e458]: "try:"
+                    - generic [ref=f11e459]: from google.colab import files; files.download('infer-bench-results.zip')
+                    - generic [ref=f11e460]: "except Exception as e:"
+                    - generic [ref=f11e461]: print('download skipped:', e)
+                - region "Cell 6 output"
+            - 'region "Cell 7: Text cell: Notes" [ref=f11e463]':
+              - generic [ref=f11e469]:
+                - heading "Notes" [level=2] [ref=f11e471]
+                - list [ref=f11e472]:
+                  - listitem [ref=f11e473]:
+                    - text: Results are append-only (
+                    - code [ref=f11e474]: results/experiments.json|csv
+                    - text: ","
+                    - code [ref=f11e475]: results/raw/<id>.json
+                    - text: ) -- disconnects lose nothing saved.
+                  - listitem [ref=f11e476]:
+                    - text: Default model
+                    - code [ref=f11e477]: Qwen/Qwen2.5-0.5B-Instruct
+                    - text: (~1 GB fp16). Do not download every model at once.
+                  - listitem [ref=f11e478]: CPU timings verify the pipeline; they are not GPU performance claims.
+          - generic [ref=f11e481]:
+            - link "Colab paid products Link will open in a new tab" [ref=f11e482] [cursor=pointer]:
+              - /url: /signup?utm_source=footer&utm_medium=link&utm_campaign=footer_links
+              - text: Colab paid products
+            - text: "-"
+            - link "Cancel contracts here Link will open in a new tab" [ref=f11e483] [cursor=pointer]:
+              - /url: /cancel-subscription
+              - text: Cancel contracts here
+    - button "Toggle Gemini" [ref=f11e485] [cursor=pointer]
+    - region "Runtime status bar" [ref=f11e489]:
+      - generic [ref=f11e490]:
+        - generic:
+          - button "Variables" [ref=f11e493] [cursor=pointer]
+          - button "Terminal" [ref=f11e499] [cursor=pointer]
+      - generic [ref=f11e504]:
+        - button "Executing (20s)" [ref=f11e926] [cursor=pointer]:
+          - progressbar [ref=f11e929]
+        - button "T4 (Python 3)" [ref=f11e752] [cursor=pointer]
+  - generic [ref=f11e503]:
+    - alert
+    - alert

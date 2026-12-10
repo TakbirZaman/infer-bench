@@ -45,8 +45,10 @@ def run_experiment(cfg: dict[str, Any], *, label: str, store: ExperimentStore,
         model_cfg["attention"] = attention_req
     if quant_req:
         model_cfg["quantization"] = quant_req
-    if speculative_mode:
-        model_cfg["speculative"] = {**(model_cfg.get("speculative") or {}), "mode": speculative_mode}
+    # One-variable-at-a-time: speculative decoding is OFF unless explicitly requested.
+    # (Inheriting it from default.yaml silently turned every ablation row into spec+attention.)
+    model_cfg["speculative"] = {**(model_cfg.get("speculative") or {}),
+                                "mode": speculative_mode or "none"}
     if draft_model:
         model_cfg["draft_model"] = draft_model
 

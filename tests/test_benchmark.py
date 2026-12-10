@@ -28,6 +28,22 @@ def test_derived_itl_is_labelled():
     assert m["itl_basis"] == "derived_average_approximation"
 
 
+def test_speculative_not_inherited_from_config(tmp_path):
+    """Regression (found in Colab GPU records): default.yaml sets prompt_lookup, but an
+    experiment that does not request speculative decoding must record spec=none.
+    Uses the int8-on-CPU gate so no model is loaded."""
+    from src.config import load_config
+    from src.experiment import ExperimentStore
+    from src.pipeline import run_experiment
+
+    cfg = load_config("configs/default.yaml", "configs/models.yaml", "configs/benchmark.yaml")
+    assert cfg["model"]["speculative"]["mode"] == "prompt_lookup"  # config default really is lookup
+    rec = run_experiment(cfg, label="spec_inheritance_probe", store=ExperimentStore(tmp_path),
+                         quant_req="int8", attention_req="sdpa")  # gated UNSUPPORTED on CPU before load
+    assert rec.speculative_mode == "none"
+    assert rec.verification_status == "UNSUPPORTED"
+
+
 def test_run_benchmark_aggregates_without_gpu():
     calls = {"n": 0}
 
