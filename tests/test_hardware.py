@@ -1,4 +1,4 @@
-from src.hardware import NOT_INSTALLED, SUPPORTED, UNSUPPORTED, audit
+from src.hardware import SUPPORTED, UNSUPPORTED, audit
 
 
 def test_audit_shape():

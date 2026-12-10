@@ -156,7 +156,6 @@ class ModelRunner:
 
     # ------------------------------------------------------------------ generation
     def _encode(self, prompt: str):
-        import torch
 
         if self.tokenizer.chat_template and getattr(self.tokenizer, "chat_template", None):
             try:
@@ -174,7 +173,11 @@ class ModelRunner:
         """One deterministic generation with token-step timestamps (TTFT/ITL inputs)."""
         import torch
 
-        from .speculative import SpeculativeUnsupported, check_draft_compatibility, extract_assistant_stats
+        from .speculative import (
+            SpeculativeUnsupported,
+            check_draft_compatibility,
+            extract_assistant_stats,
+        )
 
         if self.model is None:
             raise RuntimeError("model not loaded; call load() first")

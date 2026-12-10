@@ -8,8 +8,8 @@ from __future__ import annotations
 
 import logging
 import statistics
-import time
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 log = logging.getLogger(__name__)
 
@@ -74,8 +74,10 @@ def run_benchmark(generate_once: Callable[[str], Any], prompts: list[str],
                 torch.cuda.synchronize()
             res = generate_once(prompt)
             m = metrics_from_result(res)
-            ttfts.append(m["ttft_ms"]); itls.append(m["itl_ms"])
-            throughputs.append(m["throughput_tok_s"]); latencies.append(m["total_latency_s"])
+            ttfts.append(m["ttft_ms"])
+            itls.append(m["itl_ms"])
+            throughputs.append(m["throughput_tok_s"])
+            latencies.append(m["total_latency_s"])
             outputs.append({"prompt": prompt, "text": res.text, "token_ids": res.token_ids,
                             "input_tokens": res.input_token_count, "metrics": m,
                             "assistant_stats": getattr(res, "assistant_stats", {}) or {}})

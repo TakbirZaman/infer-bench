@@ -16,6 +16,14 @@ gpu = ["bitsandbytes>=0.43"]
 [tool.setuptools.packages.find]
 include = ["src*"]
 
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # long lines tolerated in docstring-heavy benchmark code; E/F/I/B still enforced
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"

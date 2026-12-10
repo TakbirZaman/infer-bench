@@ -12,8 +12,15 @@ from . import benchmark as bench
 from .attention import resolve_attention, verify_model_attention
 from .config import resolve_dtype_and_device
 from .evaluation import compare_outputs, quality_status
-from .experiment import ExperimentRecord, ExperimentStore, config_hash_of, new_experiment_id, software_snapshot
-from .hardware import SUPPORTED, audit as hardware_audit
+from .experiment import (
+    ExperimentRecord,
+    ExperimentStore,
+    config_hash_of,
+    new_experiment_id,
+    software_snapshot,
+)
+from .hardware import SUPPORTED
+from .hardware import audit as hardware_audit
 from .quantization import build_quant_config
 from .runner import ModelRunner, RunnerConfig
 

@@ -36,12 +36,14 @@ def compare_outputs(baseline_outputs: list[dict[str, Any]], candidate_outputs: l
     """Aggregate quality drift across prompts. Baseline outputs are the frozen reference."""
     agreements, similarities, length_devs = [], [], []
     per_prompt = []
-    for b, c in zip(baseline_outputs, candidate_outputs):
+    for b, c in zip(baseline_outputs, candidate_outputs, strict=False):
         agree = token_agreement(b.get("token_ids", []), c.get("token_ids", []))
         sim = text_similarity(b.get("text", ""), c.get("text", ""))
         blen = max(len(b.get("token_ids", [])), 1)
         dev = abs(len(c.get("token_ids", [])) - blen) / blen
-        agreements.append(agree); similarities.append(sim); length_devs.append(dev)
+        agreements.append(agree)
+        similarities.append(sim)
+        length_devs.append(dev)
         per_prompt.append({"prompt": c.get("prompt", b.get("prompt", "")),
                            "token_agreement": agree, "text_similarity": sim,
                            "length_ratio_dev": round(dev, 4)})
